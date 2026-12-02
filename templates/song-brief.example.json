@@ -1,0 +1,17 @@
+{
+  "_说明": "这是 YuE2 出歌的唯一输入。复制到你的工作目录改名 xxx-brief.json，改下面几个字段即可。",
+
+  "title": "夜色温柔",
+  "output": "out/夜色温柔.flac",
+
+  "style": "Mandarin Chinese city pop, warm female vocal, electric piano, synth bass, clean electric guitar, 96 BPM, nostalgic, intimate, night drive, subtle reverb, no drums in intro",
+
+  "lyrics": "[Intro]\n\n[Verse]\n路灯把影子拉得很长\n便利店的光还在亮\n你说这条路走过千遍\n今晚怎么有点不一样\n\n[Chorus]\n趁夜色还温柔\n把心事说给风听\n趁星星还没走\n让这一刻慢一点醒\n\n[Outro]\n夜色温柔",
+
+  "seconds": 120,
+  "mode": "full",
+  "seed": 42,
+  "use_abc": true,
+  "format": "flac",
+  "filename_prefix": "yue2/night"
+}

@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# 打包与运行产物
+dist/
+out/
+.tmp/
+
+# 个人输入（不要提交自己写的 brief / 生成的歌）
+*-brief.json
+!templates/song-brief.example.json
+
+# 虚拟环境
+.venv/
+venv/
+env/
+
+# 编辑器 / 系统
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# 日志
+*.log
